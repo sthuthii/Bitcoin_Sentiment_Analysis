@@ -69,7 +69,10 @@ and run all cells.
 
 ```text
 Bitcoin_Sentiment_Analysis.ipynb
-README.md
+Readme.md
 charts/
 summary.md
+data/
+merged_cleaned.csv
+requirements.txt
 ```
